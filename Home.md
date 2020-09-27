@@ -1,1 +1,1 @@
-Welcome to the courier-locker wiki!
+Welcome to the Courier Locker wiki!
