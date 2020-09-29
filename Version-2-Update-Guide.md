@@ -1,4 +1,4 @@
-if you're currently on version `1.x` start at step 1 
+if you're currently on version `1.x.x` start at step 1 
 
 if you're currently on version `2.0.0` start at step 3
 
