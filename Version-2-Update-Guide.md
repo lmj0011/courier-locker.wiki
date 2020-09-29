@@ -11,4 +11,4 @@ if you're currently on version `2.1.x` or higher, there's nothing you need to do
 5. update to v2.1.0 from here
 6. restore from the backup created in v2.0.0 (step 3)
 
-That is all, you can continue using the app like normal.
+That is all, you can now continue using the app like normal.
