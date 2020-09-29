@@ -3,7 +3,6 @@ if you're currently on version `1.x.x` start at step 1
 if you're currently on version `2.0.0` start at step 3
 
 if you're currently on version `2.1.x` or higher, there's nothing you need to do.
-
 <hr>
 
 ### 1. in the app, navigate to Settings and create a backup
@@ -21,5 +20,6 @@ Feel free to leave the group after installation of version 2.1.0
 ### 5. [update](https://play.google.com/store/apps/details?id=name.lmj0011.courierlocker.prod) to version `2.1.0` (it may take some time before version `2.1.0` becomes available to you)
 
 ### 6. verify app version is `2.1.0` then restore your app from the backup created in version `2.0.0` (step 3)
+<hr>
 
 That is all, you can now continue using the app like normal. :+1: 
