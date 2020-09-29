@@ -4,6 +4,8 @@ if you're currently on version `2.0.0` start at step 3
 
 if you're currently on version `2.1.x` or higher, there's nothing you need to do.
 
+<hr>
+
 ### 1. create a backup
 
 ### 2. update to v2.0.0 from here
