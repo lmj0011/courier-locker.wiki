@@ -6,16 +6,20 @@ if you're currently on version `2.1.x` or higher, there's nothing you need to do
 
 <hr>
 
-### 1. create a backup
+### 1. in the app, navigate to Settings and create a backup
 
-### 2. from [here](https://play.google.com/apps/testing/name.lmj0011.courierlocker.prod), become a tester and then update to v2.0.0
+### 2. [become a tester](https://play.google.com/apps/testing/name.lmj0011.courierlocker.prod) and then [update](https://play.google.com/store/apps/details?id=name.lmj0011.courierlocker.prod) to version `2.0.0`
 
-### 3. verify app version is `2.0.0` then create a backup
+### 3. verify app version is `2.0.0`, and then create another backup
 
-### 4. join this [Google Group](https://groups.google.com/g/courier-locker-closed-testing) (necessary to be able to install v2.1.0, you're free to leave the group after installation of v2.1.0)
+### 4. join the [Courier Locker Testing](https://groups.google.com/g/courier-locker-closed-testing/about) group
+```
+Being a member of this Google Group is necessary in order to get early access to version 2.1.0. 
+Feel free to leave the group after installation of version 2.1.0
+```
 
-### 5. from [here](https://play.google.com/store/apps/details?id=name.lmj0011.courierlocker.prod), update to version `2.1.0` (it may take some time before v2.1.0 becomes available to you)
+### 5. [update](https://play.google.com/store/apps/details?id=name.lmj0011.courierlocker.prod) to version `2.1.0` (it may take some time before version `2.1.0` becomes available to you)
 
-### 6. restore your app from the backup created in v2.0.0 (step 3)
+### 6. verify app version is `2.1.0` then restore your app from the backup created in version `2.0.0` (step 3)
 
-That is all, you can now continue using the app like normal.
+That is all, you can now continue using the app like normal. :+1: 
