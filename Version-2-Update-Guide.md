@@ -16,6 +16,6 @@ if you're currently on version `2.1.x` or higher, there's nothing you need to do
 
 ### 5. from [here](https://play.google.com/store/apps/details?id=name.lmj0011.courierlocker.prod), update to version `2.1.0` (it may take some time before v2.1.0 becomes available to you)
 
-### 6. restore from the backup created in v2.0.0 (step 3)
+### 6. restore your app from the backup created in v2.0.0 (step 3)
 
 That is all, you can now continue using the app like normal.
