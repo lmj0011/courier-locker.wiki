@@ -6,11 +6,11 @@ if you're currently on version `2.1.x` or higher, there's nothing you need to do
 
 ### 1. create a backup
 
-### 2. update to v.2.0.0 from here
+### 2. update to v2.0.0 from here
 
 ### 3. create another backup
 
-### 4. join this [Google Group](https://groups.google.com/g/courier-locker-closed-testing) (necessary to be able to install v2.1.0, you can leave the group after installation of v2.1.0)
+### 4. join this [Google Group](https://groups.google.com/g/courier-locker-closed-testing) (necessary to be able to install v2.1.0, you're free to leave the group after installation of v2.1.0)
 
 ### 5. update to v2.1.0 from here
 
