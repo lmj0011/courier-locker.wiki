@@ -8,13 +8,13 @@ if you're currently on version `2.1.x` or higher, there's nothing you need to do
 
 ### 1. create a backup
 
-### 2. update to v2.0.0 from here
+### 2. from [here](https://play.google.com/apps/testing/name.lmj0011.courierlocker.prod), become a tester and then update to v2.0.0
 
-### 3. create another backup
+### 3. verify app version is `2.0.0` then create a backup
 
 ### 4. join this [Google Group](https://groups.google.com/g/courier-locker-closed-testing) (necessary to be able to install v2.1.0, you're free to leave the group after installation of v2.1.0)
 
-### 5. update to v2.1.0 from here
+### 5. from [here](https://play.google.com/store/apps/details?id=name.lmj0011.courierlocker.prod), update to version `2.1.0` (it may take some time before v2.1.0 becomes available to you)
 
 ### 6. restore from the backup created in v2.0.0 (step 3)
 
