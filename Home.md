@@ -1,1 +1,1 @@
-Welcome to the Courier Locker wiki!
+documentation --> https://github.com/lmj0011/courier-locker/tree/master/docs
