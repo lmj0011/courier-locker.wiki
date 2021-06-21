@@ -1,1 +1,1 @@
-documentation --> https://github.com/lmj0011/courier-locker/tree/master/docs
+Looking for documentation? --> https://github.com/lmj0011/courier-locker/tree/master/docs
